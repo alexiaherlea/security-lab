@@ -19,6 +19,7 @@ docker-compose down      # tear down
 | # | Vulnerability | Report |
 |---|---------------|--------|
 | 01 | SQL injection — login bypass | [report](reports/01-sql-injection-login.md) |
+| 02 | Cross-site scripting — search field | [report](reports/02-xss-search.md) |
 
 ## Structure
 ```
